@@ -1,132 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Santhosh Sharma, backend developer">
-  <title>Santhosh Sharma — Backend developer</title>
-  <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .ticker { animation: slide 28s linear infinite; }
-    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1500px); } }
-    .fade { animation: fade 0.9s ease-out both; }
-    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    .d1 { animation-delay: 0.1s; } .d2 { animation-delay: 0.3s; } .d3 { animation-delay: 0.5s; } .d4 { animation-delay: 0.7s; }
-    .drift { animation: drift 9s ease-in-out infinite; }
-    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-18px, 12px); } }
-    .drift2 { animation: drift2 11s ease-in-out infinite; }
-    @keyframes drift2 { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(14px, -10px); } }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    .tw { animation: tw 4.5s ease-in-out infinite; opacity: 0.15; }
-    .t2 { animation-delay: 0.9s; } .t3 { animation-delay: 1.8s; } .t4 { animation-delay: 2.7s; } .t5 { animation-delay: 3.6s; }
-    @keyframes tw { 0%, 100% { opacity: 0.12; } 50% { opacity: 1; } }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Santhosh Sharma. A typed page with red pencil edits: Data Scientist crossed out, Backend developer written in. I got more interested in the systems that move and serve data than in the data itself.">
   <defs>
-    <clipPath id="canvas"><rect width="1200" height="440" rx="14"/></clipPath>
-    <clipPath id="strip"><rect x="0" y="388" width="1200" height="52"/></clipPath>
-
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFD166"/>
-      <stop offset="0.5" stop-color="#F7B32B"/>
-      <stop offset="1" stop-color="#F2711C"/>
-    </linearGradient>
-    <linearGradient id="mosaic" gradientUnits="userSpaceOnUse" x1="930" y1="96" x2="1200" y2="380">
-      <stop offset="0" stop-color="#FFD166"/>
-      <stop offset="0.5" stop-color="#F7B32B"/>
-      <stop offset="1" stop-color="#F2711C"/>
-    </linearGradient>
-    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#F7B32B" stop-opacity="0.8"/>
-      <stop offset="1" stop-color="#F2711C" stop-opacity="0.15"/>
-    </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#F7B32B" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#F2711C" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="orbA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#F7B32B" stop-opacity="0.34"/>
-      <stop offset="0.45" stop-color="#F2711C" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#F2711C" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#B8431A" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#B8431A" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- pixel mosaic: echoes the square glyph used across the portfolio -->
-    <pattern id="sq" width="18" height="18" patternUnits="userSpaceOnUse">
-      <rect width="9" height="9" rx="1.5" fill="#FFFFFF"/>
-    </pattern>
-    <linearGradient id="fadeX" gradientUnits="userSpaceOnUse" x1="930" y1="0" x2="1110" y2="0">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/>
-      <stop offset="1" stop-color="#000" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="fadeTop" gradientUnits="userSpaceOnUse" x1="0" y1="96" x2="0" y2="180">
-      <stop offset="0" stop-color="#000" stop-opacity="1"/>
-      <stop offset="1" stop-color="#000" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="fadeBottom" gradientUnits="userSpaceOnUse" x1="0" y1="320" x2="0" y2="382">
-      <stop offset="0" stop-color="#000" stop-opacity="0"/>
-      <stop offset="1" stop-color="#000" stop-opacity="1"/>
-    </linearGradient>
-    <mask id="mosaicMask" maskUnits="userSpaceOnUse" x="930" y="96" width="270" height="290">
-      <rect x="930" y="96" width="270" height="290" fill="url(#sq)"/>
-      <rect x="930" y="96" width="270" height="290" fill="url(#fadeX)"/>
-      <rect x="930" y="96" width="270" height="290" fill="url(#fadeTop)"/>
-      <rect x="930" y="96" width="270" height="290" fill="url(#fadeBottom)"/>
-    </mask>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 0 0.08  0 0 0 0.55 -0.18"/>
+    </filter>
+    <filter id="stamp" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="3" result="t"/>
+      <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 2.0" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+    <!-- hand-drawn wobble for pencil and pen strokes -->
+    <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="3.2"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#4a4a52" stroke-width="1.6" stroke-linecap="round"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#b3341f" stroke-width="1.8" stroke-linecap="round"/></marker>
   </defs>
+  <style>
+    .serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700}
+    .mono{font-family:"JetBrains Mono","Courier New",Courier,"Cascadia Mono",Consolas,monospace}
+    .hw{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-style:italic;font-weight:600}
+  </style>
 
-  <g clip-path="url(#canvas)">
-    <!-- base -->
-    <rect width="1200" height="440" fill="#0A0A0A"/>
+  <!-- paper -->
+  <rect width="1280" height="400" fill="#eee6d3"/>
+  <rect width="1280" height="400" filter="url(#grain)" opacity="0.5"/>
 
-    <!-- gradient glow -->
-    <circle class="drift" cx="1110" cy="170" r="360" fill="url(#orbA)"/>
-    <circle class="drift2" cx="880" cy="470" r="300" fill="url(#orbB)"/>
-
-    <!-- mosaic -->
-    <rect x="930" y="96" width="270" height="290" fill="url(#mosaic)" mask="url(#mosaicMask)" opacity="0.85"/>
-    <!-- a few lit squares (grid-aligned: pitch 18, offset 930/96) -->
-    <g fill="#FFD166">
-      <rect class="tw"      x="1074" y="204" width="9" height="9" rx="1.5"/>
-      <rect class="tw t2"   x="1110" y="150" width="9" height="9" rx="1.5"/>
-      <rect class="tw t3"   x="1146" y="258" width="9" height="9" rx="1.5"/>
-      <rect class="tw t4"   x="1092" y="294" width="9" height="9" rx="1.5"/>
-      <rect class="tw t5"   x="1164" y="186" width="9" height="9" rx="1.5"/>
-    </g>
-
-    <!-- frame -->
-    <rect x="0.5" y="0.5" width="1199" height="439" rx="14" fill="none" stroke="#2A2A2A"/>
-
-    <!-- eyebrow pill -->
-    <g class="fade d1">
-      <rect x="48" y="42" width="640" height="38" rx="19" fill="#0F0F0F" stroke="url(#pill)"/>
-      <circle class="pulse" cx="72" cy="61" r="5" fill="url(#brand)"/>
-      <text x="92" y="66" class="mono" font-size="14" letter-spacing="2" fill="#B8B8B8">OPEN TO INTERNSHIPS AND FULL-TIME ROLES  ·  CLASS OF 2027</text>
-    </g>
-
-    <!-- domain -->
-    <g class="fade d1">
-      <text x="1140" y="66" class="mono" font-size="13" letter-spacing="1" fill="#8C8C8C" text-anchor="end">santhoshsharrma.me ↗</text>
-    </g>
-
-    <!-- name -->
-    <g class="fade d2">
-      <text x="60" y="214" class="sans" font-size="92" font-weight="700" letter-spacing="-3" fill="#FFFFFF">Santhosh Sharma</text>
-      <rect x="64" y="236" width="120" height="3" rx="1.5" fill="url(#brand)"/>
-    </g>
-
-    <!-- tagline -->
-    <g class="fade d3">
-      <text x="64" y="288" class="sans" font-size="22" fill="#C9C9C9">Backend developer building with Java, Spring Boot and PostgreSQL.</text>
-      <text x="64" y="320" class="sans" font-size="22" fill="#8C8C8C">I want to build <tspan fill="#F7B32B" font-weight="600">products used by millions</tspan> and grow by solving real problems.</text>
-    </g>
-
-    <!-- ticker -->
-    <rect x="0" y="388" width="1200" height="1" fill="url(#rule)"/>
-    <g clip-path="url(#strip)">
-      <g class="ticker">
-        <text x="0" y="420" class="mono" font-size="14" letter-spacing="3" fill="#6E6E6E" textLength="3000" lengthAdjust="spacing">JAVA  <tspan fill="#F7B32B">◼</tspan>  SPRING BOOT  <tspan fill="#F7B32B">◼</tspan>  POSTGRESQL  <tspan fill="#F7B32B">◼</tspan>  REDIS  <tspan fill="#F7B32B">◼</tspan>  DOCKER  <tspan fill="#F7B32B">◼</tspan>  AWS  <tspan fill="#F7B32B">◼</tspan>  JUNIT 5  <tspan fill="#F7B32B">◼</tspan>  K6  <tspan fill="#F7B32B">◼</tspan>  JAVA  <tspan fill="#F7B32B">◼</tspan>  SPRING BOOT  <tspan fill="#F7B32B">◼</tspan>  POSTGRESQL  <tspan fill="#F7B32B">◼</tspan>  REDIS  <tspan fill="#F7B32B">◼</tspan>  DOCKER  <tspan fill="#F7B32B">◼</tspan>  AWS  <tspan fill="#F7B32B">◼</tspan>  JUNIT 5  <tspan fill="#F7B32B">◼</tspan>  K6  <tspan fill="#F7B32B">◼</tspan>  </text>
-      </g>
-    </g>
+  <!-- binder holes -->
+  <g fill="#e2d8bf" stroke="#1c1915" stroke-opacity=".35">
+    <circle cx="24" cy="70" r="7"/><circle cx="24" cy="200" r="7"/><circle cx="24" cy="330" r="7"/>
   </g>
+
+  <!-- coffee ring -->
+  <g filter="url(#soft)" fill="none" stroke="#8a5a2b" opacity=".22">
+    <circle cx="1196" cy="70" r="46" stroke-width="5"/><circle cx="1198" cy="72" r="43" stroke-width="1.5"/>
+  </g>
+
+  <!-- ===== typed page ===== -->
+  <text class="mono" x="64" y="62" font-size="12" letter-spacing="2" fill="#675e4f" textLength="294" lengthAdjust="spacingAndGlyphs">MEMO · FILE NO. 2027 · HYDERABAD</text>
+  <line x1="64" y1="74" x2="700" y2="74" stroke="#1c1915" stroke-width="1.2"/>
+  <text class="serif" x="60" y="156" font-size="80" fill="#1c1915" textLength="610" lengthAdjust="spacingAndGlyphs">Santhosh Sharma<tspan fill="#b3341f">.</tspan></text>
+
+  <!-- role -->
+  <text class="mono" x="64" y="204" font-size="20" fill="#1c1915" textLength="204" lengthAdjust="spacingAndGlyphs">Backend developer</text>
+  <path d="M62 214 C130 219 230 211 330 216" fill="none" stroke="#b3341f" stroke-width="2" stroke-linecap="round" filter="url(#hand)"/>
+
+  <!-- the line that changed everything -->
+  <g class="mono" font-size="15" fill="#1c1915">
+    <text x="64" y="256" textLength="414" lengthAdjust="spacingAndGlyphs">I got more interested in the systems that move</text>
+    <text x="64" y="282" textLength="350" lengthAdjust="spacingAndGlyphs">and serve data than in the data itself.</text>
+  </g>
+  <!-- redline -->
+  <path d="M64 289 C130 293 190 286 270 290 C330 293 360 288 400 289" fill="none" stroke="#b3341f" stroke-width="2" stroke-linecap="round" filter="url(#hand)"/>
+  <text class="hw" x="452" y="318" font-size="22" fill="#b3341f" textLength="120" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 452 318)">yes. this part.</text>
+  <path d="M444 310 C424 304 410 300 398 294" fill="none" stroke="#b3341f" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)" filter="url(#hand)"/>
+
+  <text class="mono" x="64" y="366" font-size="12" letter-spacing="1" fill="#675e4f" textLength="598" lengthAdjust="spacingAndGlyphs">B.Tech CSE (Data Science) · Class of 2027 · Java, Spring Boot, PostgreSQL</text>
+
+  <!-- ===== pencil sketch ===== -->
+  <g transform="translate(0 0)" fill="none" stroke="#4a4a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#hand)" opacity=".92">
+    <rect x="770" y="124" width="92" height="52" rx="3"/>
+    <rect x="918" y="124" width="92" height="52" rx="3"/>
+    <rect x="1060" y="62" width="110" height="52" rx="3"/>
+    <rect x="1060" y="190" width="110" height="52" rx="3"/>
+    <path d="M864 150 L914 150" marker-end="url(#ah)"/>
+    <path d="M1012 140 C1030 120 1040 96 1056 90" marker-end="url(#ah)"/>
+    <path d="M1012 160 C1030 182 1040 206 1056 214" marker-end="url(#ah)"/>
+    <path d="M1115 118 L1115 186" stroke-dasharray="2 7" marker-end="url(#ah)"/>
+  </g>
+  <g class="mono" font-size="13" fill="#4a4a52" text-anchor="middle">
+    <text x="816" y="155">client</text><text x="964" y="155">API</text>
+    <text x="1115" y="93">redis</text><text x="1115" y="221">postgres</text>
+  </g>
+  <!-- red loop around the middle -->
+  <path d="M906 150 C902 106 1024 106 1024 150 C1024 196 906 196 906 150" fill="none" stroke="#b3341f" stroke-width="2" stroke-linecap="round" filter="url(#hand)"/>
+  <text class="hw" x="790" y="284" font-size="22" fill="#b3341f" textLength="227" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 790 284)">the part between the data</text>
+  <text class="hw" x="804" y="310" font-size="22" fill="#b3341f" textLength="256" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 804 310)">and whoever is asking for it.</text>
+  <path d="M938 262 C934 240 924 218 916 194" fill="none" stroke="#b3341f" stroke-width="1.6" stroke-linecap="round" marker-end="url(#ar)" filter="url(#hand)"/>
+
+  <!-- stamp -->
+  <g transform="translate(1086 300) rotate(-7)" filter="url(#stamp)" opacity=".9">
+    <rect x="0" y="0" width="170" height="62" rx="3" fill="none" stroke="#b3341f" stroke-width="3"/>
+    <rect x="5" y="5" width="160" height="52" fill="none" stroke="#b3341f" stroke-width="1"/>
+    <text class="mono" x="85" y="27" font-size="14" font-weight="700" letter-spacing="2" fill="#b3341f" text-anchor="middle">OPEN TO</text>
+    <text class="mono" x="85" y="46" font-size="14" font-weight="700" letter-spacing="2" fill="#b3341f" text-anchor="middle">INTERNSHIPS</text>
+  </g>
+
+  <!-- paperclip -->
+  <path d="M742 18 L742 78 C742 90 760 90 760 78 L760 28 C760 12 734 12 734 28 L734 70" fill="none" stroke="#8a8f99" stroke-width="2.6" stroke-linecap="round"/>
 </svg>
