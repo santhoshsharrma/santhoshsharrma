@@ -1,110 +1,107 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Santhosh Sharma, backend developer" width="100%" />
+<img src="./assets/banner.svg" alt="Santhosh Sharma" width="100%" />
 
-<br>
+# Santhosh Sharma
 
+**I build backend systems that hold up under load, and prove it with numbers.**
 
+Backend · Data · AI &nbsp;|&nbsp; CS undergrad, class of 2027 &nbsp;|&nbsp; Hyderabad, India
 
-
-`CS UNDERGRAD` · `BUILDING IN PUBLIC` · `HYDERABAD, INDIA`
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F7B32B)](https://santhoshsharrma.me/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F7B32B)](https://www.linkedin.com/in/santhoshsharma)
-[![Email](https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=F7B32B)](mailto:santhoshsharmapaturi@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=F7B32B)](https://github.com/santhoshsharrma)
+[Portfolio](https://santhoshsharrma.me/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/santhoshsharma) &nbsp;·&nbsp; [Email](mailto:santhoshsharmapaturi@gmail.com) &nbsp;·&nbsp; [Writing](https://builder.aws.com/content/3KaTjkYGSofPpb2YpXD0ve2PKuy/hosting-a-static-website-on-aws-with-s3-and-cloudfront-without-breaking-the-bank)
 
 </div>
 
-<br>
+---
 
-## ◼ 01 / About
+## About
 
-CS undergrad at [SITS](https://siddhartha.org.in/). I started in data science and realised I enjoy building the systems that **move and serve** data more than analysing it. That pulled me toward backend engineering.
+I started in data science and moved toward the systems underneath it: services that take events in, keep them consistent, and serve them fast. That is where I want to work, across backend, data engineering and applied AI.
 
-Right now I'm building with **Java, Spring Boot, PostgreSQL, Redis and AWS**, and I want to deploy what I build, not just run it locally. I like the command line, version control, and code I can trace step by step. Outside the stack: design thinking, UX, psychology, and *loooong* documentaries.
+How I work:
 
-> **Open to backend / software engineering internships and entry-level roles.**
+- **I own the whole path.** Design, implementation, tests, load tests, deployment, README.
+- **I make the trade-off explicit.** Every project below lists the call I made and what it cost.
+- **I report results as measured.** Local numbers are labelled local. Weak results are published, not buried.
 
 ---
 
-## ◼ 02 / Stack
-
-| | |
+## Skills
+ 
+| Area | Tools |
 |---|---|
-| **Backend** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-000000?style=flat-square&logo=swagger&logoColor=white) |
-| **Data & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Data background** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
-
+| **Languages** | Python, Java, SQL |
+| **Frameworks** | Spring Boot, FastAPI, REST API |
+| **Databases** | PostgreSQL, Redis, MySQL, pgvector |
+| **AI / ML** | PyTorch, ONNX Runtime, CLIP, scikit-learn, LangGraph, pandas, numPy |
+| **DevOps & Cloud** | AWS (S3, CloudFront), Docker, Linux, Git |
+| **Testing** | JUnit 5, Pytest, Vitest, k6 |
+| **Frontend** | React, TypeScript, HTML, CSS |
 ---
 
-## ◼ 03 / Projects
+## Featured Projects
 
-### 🥇 [XP Engine: Gamification & Real-Time Leaderboard Engine](https://github.com/santhoshsharrma/xp-engine) &nbsp;`Featured`
-Built **XP Engine**, a gamification backend using Java 21, Spring Boot, PostgreSQL, and Redis to handle XP awards, daily streaks, and real-time leaderboards. Implemented idempotent event processing and transaction-level locking to prevent duplicate awards and lost updates under concurrent requests.
+### 1. [XP Engine](https://github.com/santhoshsharrma/xp-engine) &nbsp;·&nbsp; Backend
+*Gamification backend: XP, daily streaks, real-time leaderboards.*
 
-Achieved:
-- **1.54 ms** p50 rank lookups at **1M+ users**
-- **~918 req/s** with **0% failures** across **110K+ requests** *(local environment)*
+- **Problem:** concurrent requests can double-award XP or overwrite each other's updates.
+- **Decision:** enforce correctness in the transaction layer (idempotent event processing plus transaction-level locking) instead of trusting callers to behave.
+- **Result:** **1.54 ms** p50 rank lookups at **1M+ users**. **~918 req/s** with **0% failures** over **110K+ requests** *(local, k6)*.
 
 `Java 21` `Spring Boot` `PostgreSQL` `Redis` `Docker` `JDBC` `JUnit 5` `k6`
 
-### 🕷️ [Java Image Crawler](https://github.com/santhoshsharrma/java-image-crawler)
-Concurrent crawler built without a framework. Discovers and downloads images from web pages using HttpClient, JSoup and a fixed pool of 5 threads.
+### 2. [Orpheus](https://github.com/santhoshsharrma/orpheus-flow) &nbsp;·&nbsp; [Live](https://orpheus-flow.lovable.app) &nbsp;·&nbsp; AI Engineering
+*Speak naturally, get clean emails, notes and messages.*
 
-`Java` `Multithreading` `HTTP` `Maven`
+- **Problem:** people think out loud. Raw transcripts are full of fillers and self-corrections ("Thursday, actually Friday").
+- **Decisions:** the rewrite prompt forbids inventing names, dates or commitments, so output stays faithful. AI calls run only in server routes, so keys never reach the browser. No accounts and no stored audio, by design.
+- **Result:** streaming transcription and rewrite in four styles, with explicit handling for rate limits, oversized audio and denied mic permission.
 
-### 📊 Data projects *(where I started)*
+`TypeScript` `React 19` `TanStack Start` `Vercel AI SDK` `Vitest`
 
-| Project | What it does | Stack |
+### 3. [VERITAS Detection Engine](https://github.com/santhoshsharrma/veritas-detection-engine) &nbsp;·&nbsp; AI Engineering
+*Research prototype: is this image AI-generated?*
+
+- **Problem:** detectors that score well on one dataset often fail on unseen generators.
+- **Decisions:** two selectable detectors (EfficientNet-B0 on ONNX Runtime, CLIP ViT-L/14 with a trained head) instead of an unvalidated ensemble. A deterministic fusion layer, so the LLM explains the verdict and never decides it.
+- **Result:** **98.4% accuracy, 0.9985 ROC-AUC** on 20K CIFAKE test images. Transfer to Midjourney and GAN images is weak, and the README says so. 50 tests, Ruff clean.
+
+`Python` `FastAPI` `PyTorch` `ONNX Runtime` `CLIP` `LangGraph` `pgvector` `Docker`
+
+---
+
+## More Work
+
+### Mini Projects
+
+| Project | What I built and decided | Stack |
 |---|---|---|
-| [**Startup Fund Intelligence**](https://github.com/santhoshsharrma/startupfundinganalysis) · [Live ↗](https://startupfunding-analysis.vercel.app/) | Turned fragmented funding exploration into one dashboard: **500 records, 6 dimensions**, interactive filters, KPI aggregation, sortable deals | `React` `Vite` `Recharts` |
-| [**CORRLY**](https://github.com/santhoshsharrma/correlation-matrix-analyzer) · [Live ↗](https://santhoshsharrma.github.io/correlation-matrix-analyzer/) | Cut correlation analysis from **7 manual steps to 2 (71.4% reduction)** with automated matrix, high-correlation detection, visuals and AI-assisted reports | `JavaScript` `Statistics` |
-| [**Titanic Survival**](https://www.kaggle.com/code/theodorossantos/titanic-who-survived-and-why) | **82% accuracy** with correlation-guided feature engineering and a Random Forest | `Python` `pandas` `scikit-learn` |
+| [**Java Image Crawler**](https://github.com/santhoshsharrma/java-image-crawler) | Concurrent crawler with no framework. Fixed pool of 5 threads to keep load on target sites bounded | `Java` `HttpClient` `JSoup` |
+| [**LinkedIn Networking Tracker**](https://github.com/santhoshsharrma/linkedin-networking-engine) · [Live](https://linkedin-networking-engine.vercel.app/) | Outreach tracker with daily goals, follow-up prompts and accept-rate analytics. No backend, no tracking, no scraping, by design. Data stays in the browser | `JavaScript` `Vercel` |
+
+### Data Science & Analytics
+
+| Project | What I built and decided | Stack |
+|---|---|---|
+| [**Startup Fund Intelligence**](https://github.com/santhoshsharrma/startupfundinganalysis) · [Live](https://startupfunding-analysis.vercel.app/) | One dashboard over 500 funding records and 6 dimensions: filters, KPI aggregation, sortable deals | `React` `Vite` `Recharts` |
+| [**CORRLY**](https://github.com/santhoshsharrma/correlation-matrix-analyzer) · [Live](https://santhoshsharrma.github.io/correlation-matrix-analyzer/) | Correlation analysis cut from 7 manual steps to 2 (71.4%), with high-correlation detection and AI-assisted reports | `JavaScript` `Statistics` |
+| [**Titanic Survival**](https://www.kaggle.com/code/theodorossantos/titanic-who-survived-and-why) | 82% accuracy from correlation-guided feature engineering and a Random Forest | `Python` `scikit-learn` |
 
 ---
 
-## ◼ 04 / Education
+## Writing
 
-| | |
-|---|---|
-| 🎓 **B.Tech, Computer Science(Data Science)** | Siddhartha Institute of Technology and Sciences · Class of 2027 · CGPA **8.17** |
+- [Hosting a Static Website on AWS with S3 and CloudFront, Without Breaking the Bank](https://builder.aws.com/content/3KaTjkYGSofPpb2YpXD0ve2PKuy/hosting-a-static-website-on-aws-with-s3-and-cloudfront-without-breaking-the-bank) · AWS Builder Center
 
----
+## Recognition
 
-## ◼ 05 / Recognition
-
-- 🥈 **2nd Place, Best Project Award**: Spearheaded a 3-member team among 40 teams (top 1.7%)
-- 📄 **Published research**: [*Startup financial funding and investment insights*](https://ijdim.com/journal/index.php/ijdim/article/view/1412/1345), ijdim.com, Sep 2026. Spearheaded a 3-person team.
+- **2nd Place, Best Project Award.** Led a 3-member team among 40 teams (top 5%)
+- **Published research:** [*Startup financial funding and investment insights*](https://ijdim.com/journal/index.php/ijdim/article/view/1412/1345), ijdim.com, Sep 2026
 
 ---
 
+## Contact
 
-## ◼ 06 / Now
+Open to backend, data and AI engineering internships and entry-level roles.
 
-### ⚡ Building: Monetra, a Wallet & Double-Entry Ledger System
-A Spring Boot backend for wallet-to-wallet transfers using atomic PostgreSQL transactions and double-entry accounting. Idempotency keys prevent duplicate transfers, and row-level locking keeps concurrent withdrawals consistent.
-
-`Java` `Spring Boot` `PostgreSQL` `Redis` `Docker` `k6` `JUnit 5` `JDBC`
-
-### 🎯 Grinding
--  **System Design**
--  **Machine Coding**
--  **GitHub Foundations Certification**
--  **MongoDB Associate Developer Exam**
--  **Data Structures & Algorithms**
-
----
-
-## ◼ 07 / Get in touch
-
-<div align="center">
-
-**Open to backend and software engineering internships and entry-level roles.**
-
-📫 **santhoshsharmapaturi@gmail.com** &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/santhoshsharma) &nbsp;·&nbsp; [Portfolio ↗](https://santhoshsharrma.me/)
-
-</div>
+[santhoshsharmapaturi@gmail.com](mailto:santhoshsharmapaturi@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/santhoshsharma) &nbsp;·&nbsp; [Portfolio](https://santhoshsharrma.me/)
