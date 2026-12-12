@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Santhosh Sharma" width="100%" />
-
 # Santhosh Sharma
 
 **I build backend systems that hold up under load, and prove it with numbers.**
