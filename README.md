@@ -2,7 +2,7 @@
 
 # Santhosh Sharma
 
-**I build backend systems that hold up under load, and prove it with numbers.**
+**Curious mind. Experimental code. Endless possibilities.**
 
 Backend · Data · AI &nbsp;|&nbsp; CS undergrad, class of 2027 &nbsp;|&nbsp; Hyderabad, India
 
@@ -15,12 +15,6 @@ Backend · Data · AI &nbsp;|&nbsp; CS undergrad, class of 2027 &nbsp;|&nbsp; Hy
 ## About
 
 I started in data science and moved toward the systems underneath it: services that take events in, keep them consistent, and serve them fast. That is where I want to work, across backend, data engineering and applied AI.
-
-How I work:
-
-- **I own the whole path.** Design, implementation, tests, load tests, deployment, README.
-- **I make the trade-off explicit.** Every project below lists the call I made and what it cost.
-- **I report results as measured.** Local numbers are labelled local. Weak results are published, not buried.
 
 ---
 
