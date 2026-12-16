@@ -44,17 +44,18 @@ Small, sharp, installable.
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 [parity](https://github.com/santhoshsharrma/parity) `Go`
+### 🧭 [parity](https://github.com/santhoshsharrma/parity) `Go · VS Code`
 **Pre-flight check for your local dev environment.**
 
 Catches the missing `.env` key, the dead container, the port collision and the unapplied migration in one pass, in milliseconds.
 
-- One static binary. Zero config.
-- `check` is read-only. `fix` never overwrites or deletes.
-- `--json` and exit codes for CI. Git hook. VS Code extension.
+- One static binary. Zero config. `check` is read-only, `fix` never overwrites or deletes.
+- `--json` and exit codes for CI. Git hook included.
+- **[VS Code extension](https://marketplace.visualstudio.com/items?itemName=santhoshsharrma.parity-vscode):** live sidebar of every issue, status bar error count, click-to-jump to the exact `.env` line, one-click fixes.
 
 ```bash
 go install github.com/santhoshsharrma/parity/cmd/parity@latest
+code --install-extension santhoshsharrma.parity-vscode
 ```
 
 </td>
