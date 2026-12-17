@@ -116,12 +116,12 @@ go install github.com/santhoshsharrma/parity/cmd/parity@latest && parity check
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564#issuecomment-7802586877) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-2. 🗣 Commented on [#190](https://github.com/MossabArektout/archetype-py/pull/190#issuecomment-7771047205) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
-3. 💪 Opened PR [#190](https://github.com/MossabArektout/archetype-py/pull/190) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
-4. 🗣 Commented on [#187](https://github.com/MossabArektout/archetype-py/issues/187#issuecomment-7769627772) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
-5. 🗣 Commented on [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564#issuecomment-7769193776) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-6. 💪 Opened PR [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+1. 🎉 Merged PR [#190](https://github.com/MossabArektout/archetype-py/pull/190) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
+2. 🗣 Commented on [#190](https://github.com/MossabArektout/archetype-py/pull/190#issuecomment-7813581849) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
+3. 🗣 Commented on [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564#issuecomment-7802586877) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+4. 🗣 Commented on [#190](https://github.com/MossabArektout/archetype-py/pull/190#issuecomment-7771047205) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
+5. 💪 Opened PR [#190](https://github.com/MossabArektout/archetype-py/pull/190) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
+6. 🗣 Commented on [#187](https://github.com/MossabArektout/archetype-py/issues/187#issuecomment-7769627772) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
 <!--END_SECTION:activity-->
 
 ---
