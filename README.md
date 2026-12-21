@@ -98,7 +98,7 @@ uvx elarith run --demo
 |---|---|---|
 | [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py) | `archetype check --rule NAME`: repeatable rule filter, unknown-name error that lists valid rules, tests, docs, changelog ([#190](https://github.com/MossabArektout/archetype-py/pull/190), closes #187) | Merged |
 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | Docs: added the missing Chapter 4 symbols to the notation table and checked each meaning and unit against the equations and the controller source. Verified with a clean Sphinx build ([#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564), closes #561) | Merged |
-
+| [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | Tests: unit test for one GNSS update of the EKF localizer with the Kalman gain, estimate and covariance derived by hand. Checked that it fails when R is removed from the innovation covariance ([#657](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/657), closes #614) | Merged |
 ---
 
 ## Try my tools in 10 seconds
