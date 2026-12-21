@@ -116,12 +116,12 @@ go install github.com/santhoshsharrma/parity/cmd/parity@latest && parity check
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#657](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/657) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-2. 🗣 Commented on [#614](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/614#issuecomment-7869341664) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-3. 🗣 Commented on [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564#issuecomment-7869332954) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-4. 🎉 Merged PR [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
-5. 🗣 Commented on [#190](https://github.com/MossabArektout/archetype-py/pull/190#issuecomment-7832116497) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
-6. 🎉 Merged PR [#190](https://github.com/MossabArektout/archetype-py/pull/190) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
+1. 🎉 Merged PR [#657](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/657) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+2. 💪 Opened PR [#657](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/657) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+3. 🗣 Commented on [#614](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/614#issuecomment-7869341664) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+4. 🗣 Commented on [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564#issuecomment-7869332954) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+5. 🎉 Merged PR [#564](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/564) in [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+6. 🗣 Commented on [#190](https://github.com/MossabArektout/archetype-py/pull/190#issuecomment-7832116497) in [MossabArektout/archetype-py](https://github.com/MossabArektout/archetype-py)
 <!--END_SECTION:activity-->
 
 ---
